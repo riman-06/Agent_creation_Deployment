@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "4ji9fD15UVo=",
+  "success": true,
+  "projectFilePath": "/workspaces/Agent_creation_Deployment/Myagent/Myagent.csproj",
+  "expectedPackageFiles": [
+    "/home/codespace/.nuget/packages/questpdf/2026.7.0/questpdf.2026.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}
