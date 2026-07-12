@@ -1,0 +1,11 @@
+services:
+  myagent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: 8080
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+    restart: unless-stopped
